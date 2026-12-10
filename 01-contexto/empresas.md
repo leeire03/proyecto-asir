@@ -122,7 +122,7 @@ y preparan presupuestos. Uno de ellos es jefe técnico.
 
 Elige una empresa: TecnoTienda, RedesMancha o Aplicaciones Centro. Usa solo la descripción de «Los casos», al principio de este archivo.
 
-**Empresa elegida:** …
+**Empresa elegida:** RedesMancha
 
 Escribe todas sus áreas. Añade las filas que necesites y no inventes departamentos que no aparecen en el caso. Si hiciste el organigrama opcional, puedes aprovecharlo.
 
@@ -135,7 +135,7 @@ Escribe todas sus áreas. Añade las filas que necesites y no inventes departame
 
 **D1. ¿Quién dirige o coordina el trabajo de la empresa?**
 
-Respuesta: …
+Respuesta: La dirección
 
 **D2. Pon un ejemplo de cómo colaboran dos áreas para atender a un cliente. Di qué hace cada una.**
 
